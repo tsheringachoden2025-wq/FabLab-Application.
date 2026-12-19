@@ -8,3 +8,23 @@ A wind-up toy works by storing energy in a tightly wound metal spring when its k
 ### Uses of Wind-Up Toys
 
 Wind-up toys are used for entertainment, play and collecting. They can also encourage creativity, curiosity and hand coordination through winding and playing with them. Some are designed as educational toys to help children understand basic mechanical concepts such as springs, gears and stored energy.
+# Project Idea
+
+## Description
+
+My idea for the Fab Academy application is to create a wind-up toy due to the limited stretch of time. Although it is a very simple idea, I feel that we can make fabulous things by just understanding the basic mechanisms of a wind-up toy. The wind-up toy I want to make can be used for motor practice and entertainment, which makes it a great option for individuals with motor difficulties.
+
+## Designing
+
+The design of the toy will have an irregular shape (most likely something like a potato) with a big winding key, as both can help with motor practice. The wheels of the toy will have rubber tires to prevent harming the user and will be placed beneath the main body.
+
+## Mechanical Components
+
+- 1 mainspring
+- 3 spur gears
+- 2 gear shafts
+- 1 winding key
+- 1 ratchet mechanism
+- 1 gearbox casing
+- 2–4 bushings
+- 1 output shaft

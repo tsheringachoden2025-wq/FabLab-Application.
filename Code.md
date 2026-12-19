@@ -1,4 +1,4 @@
-## CODE
+## CODE 𓂃۶ৎ
 
 The code I used for my simulation was generated with the help of ChatGPT, with guidance from one of the seniors. Since I had not learned Arduino programming or HTML at that point, I provided ChatGPT with a prompt explaining how I wanted my simulation to work.
 

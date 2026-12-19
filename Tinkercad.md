@@ -45,7 +45,11 @@ Each servo motor was connected using three wires: power (5V), ground (GND) and a
 
 I included these motors to make the simulation more representative of my actual toy design and to provide a visual demonstration of how the wheels would move when the toy is activated.
 ⤷ <img width="704" height="436" alt="Screenshot 2026-12-18 155725" src="https://github.com/user-attachments/assets/82b9b9c1-b55d-44b9-9201-e2491eb5cc96" />
+## Tinkercad Simulation
 
+You can view and interact with my completed Tinkercad simulation using the link below:
+
+[Click here to view my Tinkercad simulation](https://www.tinkercad.com/things/elfS2J3HTBo-fablab-application?sharecode=dZULRbHdpeUGbZFmMD6WJw2hW1-SriOaZQs2-iQlZJ4)
 ## Conclusionᯓ★
 
 After assembling all the components, completing the wiring and uploading the code, I was able to create a working simulation of my wind-up toy using Tinkercad. Although it is not an exact representation of the mechanical wind-up mechanism, it demonstrates the basic movement and electronic control of the toy. This simulation helped me understand the relationship between hardware and programming while giving me a starting point for developing my actual prototype.

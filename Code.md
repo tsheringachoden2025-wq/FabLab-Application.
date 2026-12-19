@@ -7,7 +7,7 @@ The prompt I used was:
 > "Write a complete Arduino code for my Tinkercad wind-up toy simulation using an Arduino Uno, L293D, DC motor, two servo motors, pushbutton and LED. When the simulation starts, all motors must remain still. Each button press should add 25 energy points (maximum 100), activate both servos to represent the hidden wheels, start the DC motor and turn on the LED. As energy gradually decreases, the DC motor should slow down and the servos should reduce their movement speed. When energy reaches zero, all motors should stop and the LED should turn off. Use my existing pin connections (button D2, LED D3, L293D enable D5, inputs D8 and D9, and servos D10 and D11), use millis() instead of long delays, prevent unwanted startup movement, and make the code fully compatible with Tinkercad Circuits. Explain any limitations of standard positional servos."
 
 Using this prompt, I was able to generate the code needed for my simulation. With the help of a senior, I made sure the code worked with my existing connections and adjusted it to achieve the movement I wanted. This process also helped me understand how programming controls the different electronic components in my project.
-## Key Concepts Used in the Code
+## Key Concepts Used in the Code 𖦹°·𓇼
 
 The code is structured around several key concepts that help control the different components of my wind-up toy simulation.
 
@@ -19,7 +19,7 @@ The code is structured around several key concepts that help control the differe
 
 4. **Timing Control:** The code uses `millis()` to manage timing without relying on long delays. This helps control the speed of the motor, servo movements and energy reduction while keeping the simulation responsive.
 
-## Code Structure
+## Code Structure 𖦹°·𓇼
 
 The code is organized into two main functions: `setup()` and `loop()`. Each function has a specific role in making the simulation work.
 
@@ -28,7 +28,7 @@ The code is organized into two main functions: `setup()` and `loop()`. Each func
 - **Loop Function (`loop()`):** This function runs continuously while the simulation is active. It checks for button presses, manages the energy levels and controls the DC motor, servo motors and LED according to the remaining energy.
 
 Together, these two functions allow the simulation to respond to button presses and control the toy's movement.
-### Initialization and Setup
+### Initialization and Setup 𖦹°·𓇼
 
 The initialization section of the code is responsible for preparing the Arduino and setting up the different components before the simulation begins.
 
@@ -102,4 +102,5 @@ void loop() {
   }
 }
 
-**A small note:** The servo motors in this simulation move back and forth rather than rotating continuously like actual wheels. Also, I used `delay(250)` in the code to prevent the button from registering multiple presses too quickly. Although I originally wanted to use only `millis()` for timing, this small delay was included for button control.
+**A small note:** The servo motors in this simulation move back and forth rather than rotating continuously like actual wheels. Also, I used `delay(250)` in the code to prevent the button from registering multiple presses too quickly. Although I originally wanted to use only `millis()` for timing, this small delay was included for button control. 
+# THANK YOU 𖦹°·𓇼

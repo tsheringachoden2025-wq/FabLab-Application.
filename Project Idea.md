@@ -1,5 +1,9 @@
 # **Project Idea: Wind up toy ͙͘͡★** 
 <img width="447" height="447" alt="images" src="https://github.com/user-attachments/assets/b83742cf-fe14-4f69-b7f2-bec898047c06" />
+## Draft sketches 𖦹°·𓇼
+<img width="4080" height="3060" alt="20261219_193843" src="https://github.com/user-attachments/assets/c19ec9e9-81f3-42c3-8df4-7bfe2d9987ce" />
+<img width="4080" height="3060" alt="20261219_193851" src="https://github.com/user-attachments/assets/5632daa3-0976-4766-b243-c9a0be0b634f" />
+
 
 ## How Does a Wind-Up Toy Work? 𖦹°·𓇼
 

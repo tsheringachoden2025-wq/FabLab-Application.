@@ -21,4 +21,6 @@ To arrange them properly, I held down the Shift key and selected both tires befo
 </p>
 I then added a cylinder and scaled it down until it became thin and straw-like in shape. After that, I added a star shape and joined the two shapes together to create the winding key. I chose a star because its multiple points provide different spaces to grip and adjust, which could help encourage hand coordination and motor practice. Since improving motor skills is one of the main goals of my project, I wanted the winding key to be more than just a functional part of the toy. I also wanted it to be interesting and easier to interact with.
 After creating the keyring, I added it to the main body of the toy and adjusted its position to make it look more like an actual wind-up toy. I made a few additional adjustments to the overall model to bring the different parts together and give the design a more complete appearance. This helped me visualise how the winding mechanism would fit into the final toy.
+<img width="595" height="344" alt="Screenshot 2026-12-18 221551" src="https://github.com/user-attachments/assets/9497279e-3ea3-423e-af95-4dfb928a1023" /> 
+
 
